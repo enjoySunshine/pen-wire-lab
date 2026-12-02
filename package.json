@@ -35,6 +35,7 @@
   "scripts": {
     "test": "vitest run",
     "lint": "eslint",
+    "render:pen-wire": "node scripts/render-pen-wire.mjs",
     "prepublishOnly": "rm -rf dist && rollup -c"
   },
   "engines": {

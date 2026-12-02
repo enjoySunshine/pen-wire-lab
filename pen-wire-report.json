@@ -1,0 +1,237 @@
+{
+  "path": "M10,8L16,12M14,2L10,8M10,8L4,14M10,8L2,4M14,2L2,4L4,14L16,12Z",
+  "lamps": [
+    {
+      "id": 1,
+      "name": "第一盏",
+      "point": [
+        2,
+        4
+      ],
+      "center": false
+    },
+    {
+      "id": 2,
+      "name": "第二盏",
+      "point": [
+        14,
+        2
+      ],
+      "center": false
+    },
+    {
+      "id": 3,
+      "name": "第三盏",
+      "point": [
+        16,
+        12
+      ],
+      "center": false
+    },
+    {
+      "id": 4,
+      "name": "第四盏",
+      "point": [
+        4,
+        14
+      ],
+      "center": false
+    },
+    {
+      "id": 5,
+      "name": "第五盏",
+      "point": [
+        10,
+        8
+      ],
+      "center": true
+    }
+  ],
+  "innerStrokes": [
+    {
+      "no": 1,
+      "from": [
+        10,
+        8
+      ],
+      "to": [
+        16,
+        12
+      ],
+      "dx": 6,
+      "dy": 4,
+      "squaredLength": 52
+    },
+    {
+      "no": 2,
+      "from": [
+        14,
+        2
+      ],
+      "to": [
+        10,
+        8
+      ],
+      "dx": -4,
+      "dy": 6,
+      "squaredLength": 52
+    },
+    {
+      "no": 3,
+      "from": [
+        10,
+        8
+      ],
+      "to": [
+        4,
+        14
+      ],
+      "dx": -6,
+      "dy": 6,
+      "squaredLength": 72
+    },
+    {
+      "no": 4,
+      "from": [
+        10,
+        8
+      ],
+      "to": [
+        2,
+        4
+      ],
+      "dx": -8,
+      "dy": -4,
+      "squaredLength": 80
+    }
+  ],
+  "outerEdges": [
+    {
+      "no": 1,
+      "from": [
+        14,
+        2
+      ],
+      "to": [
+        2,
+        4
+      ],
+      "dx": -12,
+      "dy": 2,
+      "squaredLength": 148
+    },
+    {
+      "no": 2,
+      "from": [
+        2,
+        4
+      ],
+      "to": [
+        4,
+        14
+      ],
+      "dx": 2,
+      "dy": 10,
+      "squaredLength": 104
+    },
+    {
+      "no": 3,
+      "from": [
+        4,
+        14
+      ],
+      "to": [
+        16,
+        12
+      ],
+      "dx": 12,
+      "dy": -2,
+      "squaredLength": 148
+    },
+    {
+      "no": 4,
+      "from": [
+        16,
+        12
+      ],
+      "to": [
+        14,
+        2
+      ],
+      "dx": -2,
+      "dy": -10,
+      "squaredLength": 104
+    }
+  ],
+  "triangles": [
+    {
+      "no": 1,
+      "lampIds": [
+        5,
+        3,
+        2
+      ],
+      "area": 26
+    },
+    {
+      "no": 2,
+      "lampIds": [
+        5,
+        4,
+        3
+      ],
+      "area": 30
+    },
+    {
+      "no": 3,
+      "lampIds": [
+        1,
+        4,
+        5
+      ],
+      "area": 36
+    },
+    {
+      "no": 4,
+      "lampIds": [
+        2,
+        1,
+        5
+      ],
+      "area": 32
+    }
+  ],
+  "innerSquaredLengths": [
+    52,
+    52,
+    72,
+    80
+  ],
+  "outerSquaredLengths": [
+    148,
+    104,
+    148,
+    104
+  ],
+  "innerSquaredTotal": 256,
+  "outerSquaredTotal": 504,
+  "totalSquared": 760,
+  "outerArea": 124,
+  "triangleAreaTotal": 124,
+  "triangleAreas": [
+    26,
+    30,
+    36,
+    32
+  ],
+  "differences": {
+    "thirdMinusFirst": 20,
+    "fourthMinusThird": 8,
+    "outerLongMinusShort": 44,
+    "innerFirstTwoSum": 104,
+    "innerFirstTwoMinusFourth": 24,
+    "maxTriangleMinusMinTriangle": 10,
+    "secondMinusSmallest": 4,
+    "largestMinusFourth": 4
+  }
+}

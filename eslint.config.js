@@ -8,5 +8,6 @@ export default defineConfig([
   {files: ["src/**/*.{js,ts}"], languageOptions: {globals: globals.browser}},
   {languageOptions: {ecmaVersion: 2019, sourceType: "module"}},
   {rules: {"no-cond-assign": 0, "no-constant-condition": 0, "no-useless-assignment": 0}},
+  {files: ["scripts/**/*.{js,mjs,cjs}"], languageOptions: {ecmaVersion: 2022, sourceType: "module", globals: globals.node}},
   {files: ["rollup.config.js"], languageOptions: {ecmaVersion: 2026}}
 ]);
